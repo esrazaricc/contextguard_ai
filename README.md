@@ -8,39 +8,11 @@ Bu proje, iş sağlığı ve güvenliği alanında yapay zeka destekli görsel a
 
 ---
 
+
+
 ## Demo Görselleri
 
-Aşağıdaki görsellerde farklı eşik değerleri kullanılarak sistemin nasıl tepki verdiği incelenmiştir.
-
-### Eşik Değeri: 50 px
-
-Düşük eşik değerinde sistem yalnızca personel ve iş makinesi birbirine çok yaklaştığında kritik uyarı üretir.
-
-![Eşik 50](assets/esik50.png)
-
----
-
-### Eşik Değeri: 100 px
-
-100 px eşik değerinde sistem daha erken uyarı vermeye başlar. Bu değer, yakın temas öncesi riskli durumları gözlemlemek için kullanılmıştır.
-
-![Eşik 100](assets/esik100.png)
-
----
-
-### Eşik Değeri: 350 px
-
-350 px eşik değerinde sistem daha hassas davranır ve daha geniş bir alanı riskli kabul eder. Bu durum, sistemin farklı eşik değerlerinde nasıl tepki verdiğini gözlemlemek için kullanılmıştır.
-
-![Eşik 350](assets/esik350.png)
-
----
-
-### Personel Algılanmayan Senaryo
-
-Bu senaryoda personel algılanmadığında sistemin davranışı incelenmiştir. Bu test, nesne tespit başarısının risk üretimi üzerindeki etkisini görmek amacıyla eklenmiştir.
-
-![Personel Algılanmayan Senaryo](assets/noneperson.png)
+Projeye ait ekran görüntüleri ve eşik değeri deney görselleri `assets/` klasörü içerisinde verilmiştir. Aşağıdaki görsellerde farklı eşik değerleri kullanılarak sistemin nasıl tepki verdiği incelenmiştir.
 
 ---
 
@@ -206,6 +178,3 @@ python download_test_videos.py
 
 
 
-## Lisans
-
-Bu proje araştırma, prototipleme ve portföy sunumu amacıyla paylaşılmıştır. Kullanım koşulları için ayrıca bir lisans dosyası eklenebilir.
